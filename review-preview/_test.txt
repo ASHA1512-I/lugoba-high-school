@@ -1,2 +1,0 @@
-check quotes: 'single' and "double"
-new line
